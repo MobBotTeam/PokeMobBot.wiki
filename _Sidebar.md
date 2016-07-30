@@ -1,4 +1,3 @@
-* [Official Website] (http://PokeMobBot.io/)
 * [Home](https://github.com/PocketMobsters/PokeMobBot/wiki)
 * [About PokeMobBot](https://github.com/PocketMobsters/PokeMobBot/wiki/About-PokeMobBot)
  * [Team members](https://github.com/PocketMobsters/PokeMobBot/wiki/About-PokeMobBot#team-members)
