@@ -1,1 +1,36 @@
-Welcome to the PokeMobBot wiki!
+# Welcome to the PokeMobBot wiki!
+[![](http://i.imgur.com/NwUlZC3.png)](http://PokeMobBot.io/)
+## Sitemap
+* [Official Website] (http://PokeMobBot.io/)
+* [Home](https://github.com/PocketMobsters/PokeMobBot/wiki)
+* [About PokeMobBot](https://github.com/PocketMobsters/PokeMobBot/wiki/About-PokeMobBot)
+ * [Team members](https://github.com/PocketMobsters/PokeMobBot/wiki/About-PokeMobBot#team-members)
+* [Chat & Rules](https://github.com/PocketMobsters/PokeMobBot/wiki/Chat-&-Rules)
+ * [Chatting using Discord](https://github.com/PocketMobsters/PokeMobBot/wiki/Chat-&-Rules#chatting-using-discord)
+ * [Rules](https://github.com/PocketMobsters/PokeMobBot/wiki/Chat-&-Rules#chatting-using-discord)
+ * [Some more info](https://github.com/PocketMobsters/PokeMobBot/wiki/Chat-&-Rules#some-more-info)
+* [Donations](https://github.com/PocketMobsters/PokeMobBot/wiki/Donations)
+ * [PayPal donations](https://github.com/PocketMobsters/PokeMobBot/wiki/Donations)
+ * [Bitcoin donations](https://github.com/PocketMobsters/PokeMobBot/wiki/Donations)
+* [FAQ](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ)
+* [Getting Started](https://github.com/PocketMobsters/PokeMobBot/wiki/Getting-Started)
+ * [Compiled Release Setup](https://github.com/PocketMobsters/PokeMobBot/wiki/Compiled-Releases)
+ * [Source Code Setup](https://github.com/PocketMobsters/PokeMobBot/wiki/Source-Code)
+ * [GPX Pathing Setup](https://github.com/PocketMobsters/PokeMobBot/wiki/GPX-Pathing-Setup)
+ * [Sniping Setup](https://github.com/PocketMobsters/PokeMobBot/wiki/Sniping-Setup)
+   - [Manual Locations](https://github.com/PocketMobsters/PokeMobBot/wiki/Manual-Locations-Sniping-Guide)
+    - [Automatic Locations](https://github.com/PocketMobsters/PokeMobBot/wiki/Automatic-Locations-Sniping-Guide)
+* [Config](https://github.com/PocketMobsters/PokeMobBot/wiki/Config)
+* [Resources](https://github.com/PocketMobsters/PokeMobBot/wiki/Resources)
+* [Todo](https://github.com/PocketMobsters/PokeMobBot/wiki/Todo)
+
+## License
+    This Project is licensed as GNU (GNU GENERAL PUBLIC LICENSE v3) 
+
+You can find all necessary Information [here](https://github.com/NecronomiconCoding/Pokemon-Go-Bot/blob/master/LICENSE.md).
+
+## Credits
+Thanks to Feroxs' hard work on the API & Console we are able to manage something like this.
+
+Without him, this would not have been available.
+![](http://i.imgur.com/JJkzE0p.png) Thanks to everyone who voluntaired by contributing to the Pull Requests!
