@@ -1,6 +1,6 @@
 # Welcome to the PokeMobBot wiki!
-## Sitemap
 ![](http://i.imgur.com/bkTrqKb.png)
+## Sitemap
 * [Home](https://github.com/PocketMobsters/PokeMobBot/wiki)
 * [About PokeMobBot](https://github.com/PocketMobsters/PokeMobBot/wiki/About-PokeMobBot)
  * [Team members](https://github.com/PocketMobsters/PokeMobBot/wiki/About-PokeMobBot#team-members)
