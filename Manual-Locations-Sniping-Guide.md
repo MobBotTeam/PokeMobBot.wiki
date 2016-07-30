@@ -14,7 +14,7 @@ Defined by the scheduled interval above, PokeMobBot will utilize PokeVision to s
 Each configuration will not be applied until PokeMobBot is restarted.
 
 1. Enable sniping by setting `SnipeAtPokestops` to `true`
-2. Navigate to the config.json located in the Config folder and locate the  `PokemonToSnipe` list
+2. Navigate to the config.JSON located in the Config folder and locate the  `PokemonToSnipe` list
 3. Locate the `Locations` section in the `PokemonToSnipe` list. This is where we begin setting up our sniping points. Check the [Resources](https://github.com/PocketMobsters/PokeMobBot/wiki/Resources) section for locations. You can list multiple locations for the PokeMobBot to check.
 An example of this would be:
 
@@ -59,7 +59,7 @@ Do not add too many Pokemon or locations to the `PokemonToSnipe` list. When Poke
 
 An example of a syntax mistake would be:
 
-A) Typing Mr. Mime or Mr Mime where the correct syntax would be MrMime.
+A) Typing Mr. Mime or Mr. Mime where the correct syntax would be MrMime.
 
 B) Typing a name incorrectly, Pikochu as opposed to the correct Pikachu.
 
