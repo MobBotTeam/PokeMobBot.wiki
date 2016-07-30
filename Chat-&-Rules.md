@@ -1,6 +1,6 @@
 # Chatting using Discord
 
-Chatting about this Repository can be done on our Discord: [https://discord.gg/VsVrjgr](https://discord.gg/VsVrjgr)
+Chatting about this Repository can be done on our Discord: [https://discord.gg/8msqsWV)
 
 Please keep your conversations in the designated channels.
 
@@ -12,10 +12,10 @@ Talking/chatting about other bots can be done on [Reddit](https://www.reddit.com
 ### Rules
 1. Do not argue with ranks, this means anyone who has a rank higher than Donator.
 2. Do not post pre-compiled programs/links except for [PokeMobBot's official Github releases](https://github.com/PocketMobsters/PokeMobBot/releases).
-3. Posting binaries is forbidden (who knows what might be in there).
+3. Posting binaries are forbidden (who knows what might be in there).
 4. Selling in our Discord server is not allowed.
 5. Keep it mature, don't insult people and have fun.
-6. Github link's to forks of FeroxRev's PokemonGo.RocketAPI belong in the #forks channels
+6. Github link's to forks of FeroxRev's PokemonGo.RocketAPI belongs in the #forks channels
  * Posting links to all other bots are not allowed. This includes web services, scripts, and forum posts.
  * Extended discussion of other bots can be reserved for the #off-topic or private messages
 
