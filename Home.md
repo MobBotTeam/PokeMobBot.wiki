@@ -1,5 +1,4 @@
 # Welcome to the PokeMobBot wiki!
-[![](http://i.imgur.com/NwUlZC3.png)](http://PokeMobBot.io/)
 ## Sitemap
 * [Official Website] (http://PokeMobBot.io/)
 * [Home](https://github.com/PocketMobsters/PokeMobBot/wiki)
