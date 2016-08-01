@@ -158,7 +158,7 @@ Change the delimiter for lat/long within the .gpx file or config file from **com
 ***
 ### How do I configure the bot to not catch any Pokemon?
 Set `UsePokemonToNotCatchFilter` to `true` in config.json and add the values from the below PasteBin to your PokemonsToIgnore in your config.json file in the Config directory:
-http://pastebin.com/raw/RWLDMRys
+http://pastebin.com/raw/KbeHSqPc
 
 ***
 ### I received an "An existing connection was forcibly closed by the remote host." exception during runtime
