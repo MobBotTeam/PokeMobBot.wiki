@@ -36,7 +36,7 @@ Download and Install [Visual Studio 2015](https://go.microsoft.com/fwlink/?LinkI
 5. Change AuthType to `google` or `ptc` based on your login type
 6. Enter your username and password with quotes around them. You can find an example below.
  * For Google logins, use `GoogleUsername` and `GooglePassword`.
-   - If the Google login uses 2-factor authentication, you will be prompted when PokeMobBot attempts to login.
+   - If the Google login uses 2-factor authentication, you will need to follow additional steps described [here](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ/#how-do-i-login-with-my-google-account-that-utilizes-2-factor-authentication).
  * For PTC logins, use `PTCUsername` and `PTCPassword`.
 
      ```JSON
