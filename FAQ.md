@@ -4,6 +4,7 @@
 * [Every Pokemon I try to catch returns CatchFlee and I cannot claim any Pokestops](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ#every-pokemon-i-try-to-catch-returns-catchflee-and-i-cannot-claim-any-pokestops)
 * [How do I run PokeMobBot without any prompts?](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ#how-do-i-run-PokeMobBot-without-any-prompts)
 * [Can I still login to my account on the Pokemon GO app while PokeMobBot is running?](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ/#can-i-still-login-to-my-account-on-the-pokemon-go-app-while-PokeMobBot-is-running)
+* [How do I login with my Google account that utilizes 2-factor authentication?](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ/#how-do-i-login-with-my-google-account-that-utilizes-2-factor-authentication)
 * [When I try to build the source code, I receive "One or more projects were not loaded correctly"](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ#when-i-try-to-build-the-source-code-i-receive-a-one-or-more-projects-were-not-loaded-correctly-error)
 * [How do I run multiple bots at once?](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ#how-do-i-run-multiple-bots-at-once)
 * [When I launch the .exe after setting my configurations, the app immediately crashes and displays a bunch of JSON reference exceptions](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ/#when-i-launch-the-exe-after-setting-my-configurations-the-app-immediately-crashes-and-displays-a-bunch-of-json-reference-exceptions)
@@ -47,6 +48,17 @@ Set `StartupWelcomeDelay` to `false`. This setting is default to `true` to preve
 ***
 ### Can I still login to my account on the Pokemon GO app while PokeMobBot is running?
 Yes! Only if you turn off Location services or GPS on your device while the PokemonGO app is in use. Otherwise, you will be soft-banned by Niantic. With GPS turned off, you will only be able to manage your Pokemon and items, but it is better than nothing. You will not be able to spin Pokestops or catch Pokemon in the app.
+
+***
+### How do I login with my Google account that utilizes 2-factor authentication?
+Instead of your normal password, you will need to create an app password as described [here](https://support.google.com/accounts/answer/185833?hl=en)
+
+1. Visit your App passwords page. You may be asked to sign in to your Google Account.
+2. At the bottom, click Select app and select Other. Type in PokeMobBot.
+3. Select Generate.
+4. Follow the instructions to enter the App password (the 16 character code in the yellow bar) in your app.
+5. Select Done.
+
 
 ***
 ### When I try to build the source code, I receive a "One or more projects were not loaded correctly" error
