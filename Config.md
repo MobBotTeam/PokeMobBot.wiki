@@ -78,15 +78,11 @@ When `AutomaticallyLevelUpPokemon ` is set to `true`, a randomly selected Pokemo
 
 #### LevelUpByCPorIv (Value)
 NOTE: Only if`AutomaticallyLevelUpPokemon ` is set to `true`
-This option specifies whether to use `UpgradePokemonCpMinimum` or `UpgradePokemonIvMinimum` when populating the list of potential Pokemon to level up.
+This option specifies whether to use `UpgradePokemonCpMinimum` or `UpgradePokemonIvMinimum` when sorting the list of potential Pokemon to level up. This will give priority to IV or CP if stardust resources are limited. Any Pokemon above the `UpgradePokemonCpMinimum` and `UpgradePokemonIvMinimum` values will be scheduled for upgrade.
 
-#### UpgradePokemonCpMinimum (Value)
-NOTE: Only if`AutomaticallyLevelUpPokemon ` is set to `true` and `LevelUpByCPorIV` is set to `cp`
-Any Pokemon above this threshold in CP could be randomly selected to be leveled up by one step.
-
-#### UpgradePokemonIvMinimum (Value)
-NOTE: Only if`AutomaticallyLevelUpPokemon ` is set to `true` and `LevelUpByCPorIV` is set to `iv`
-Any Pokemon above this threshold in IV could be randomly selected to be leveled up by one step.
+#### UpgradePokemonCpMinimum (Value) AND UpgradePokemonIvMinimum (Value)
+NOTE: Only if`AutomaticallyLevelUpPokemon ` is set to `true`.
+Any Pokemon above this both of these thresholds in CP and IV respectively will be leveled up by one step given sufficient resources.
 
 ## Transferring
 ### Executes based on the [scheduled interval](#scheduled-intervals)
@@ -167,6 +163,31 @@ If a Pokemon is above this CP, use an Ultra ball.
 
 #### UseMasterBallAboveCp (Value)
 If a Pokemon is above this CP, use a Master ball.
+
+### Throwing
+#### HumanizeThrows (Value)
+If `HumanizeThrows` is set to `true`, the below throwing values will be utilized when throwing pokeballs during catching. PokeMobBot will randomly select a range between `ThrowAccuracyMax` and `ThrowAccuracyMin` to determine if it should miss or not.
+If set to `false`, PokeMobBot will throw an excellent throw with a spin every time.
+
+#### ThrowAccuracyMin (Value)
+Minimum accuracy for humanize throw
+
+#### ThrowAccuracyMax (Value)
+Maximum accuracy for humanize throw
+
+#### ThrowSpinFrequency 
+Chance to spin for extra experience
+
+### Berries
+NOTE: PokeMobBot will use a razzberry if any of the conditions are true:
+#### UseBerryMinCp (Value) 
+Use berry if Pokemon is above this CP value
+
+#### UseBerryMinIv (Value)
+Use berry if Pokemon is above this IV value
+
+#### UseBerryBelowCatchProbability (Value)
+Use berry if catch probability is below this value
 
 ## Sniping
 ### Executes based on the [scheduled interval](#scheduled-intervals)
@@ -260,7 +281,7 @@ Value used when evolving to determine the number of evolutions needed to trigger
 #### ItemRecycleFilter (List)
 List of max values mapped to each non-Pokeball, non-potion, and non-revive Pokemon Go item. During the recycling stage, any item that is over the max count is recycled to meet the value. This is to prevent full inventories.
 
-#### TotalAmountOfPokebalsToKeep (Value)
+#### TotalAmountOfPokeballsToKeep (Value)
 Total amount of pokeball-type items to keep. PokeMobBot will try to intelligently prioritize higher pokeballs when farming Pokestops.
 
 #### TotalAmountOfPotionsToKeep (Value)
@@ -268,6 +289,9 @@ Total amount of potion-type items to keep. PokeMobBot will try to intelligently 
 
 #### TotalAmountOfRevivesToKeep (Value)
 Total amount of revive-type items to keep. PokeMobBot will try to intelligently prioritize higher revives when farming Pokestops.
+
+#### RecycleInventoryAtUsagePercentage (Value)
+Recycle based on a percentage of your items instead of hard set values
 
 ## Other
 On startup, PokeMobBot displays a list of the top CP/IV Pokemon in your inventory, this setting will change how many Pokemon to display.
