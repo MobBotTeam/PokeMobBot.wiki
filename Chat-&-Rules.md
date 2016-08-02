@@ -18,6 +18,8 @@ Talking/chatting about other bots can be done on [Reddit](https://www.reddit.com
 6. Github link's to forks of FeroxRev's PokemonGo.RocketAPI belongs in the #forks channels
  * Posting links to all other bots are not allowed. This includes web services, scripts, and forum posts.
  * Extended discussion of other bots can be reserved for the #off-topic or private messages
+7. Links to other Discord servers are not allowed.
+ * We have had too many issues with people spam advertising NSFL servers.
 
 Keep in mind that new rules can be added at any time. Moderators, helpers and other ranks have the right to mute, ban and kick if needed.
 
