@@ -264,6 +264,9 @@ Defines the specific port PokeMobBot should connect to for the `SnipeLocationSer
 #### UseTransferIvForSnipe (Value)
 When `UseTransferIvForSnipe` is set to `true`, PokeMobBot will use the the global `KeepMinIvPercentage` value and `PokemonTransferFilter` list to determine if it should attempt to snipe a Pokemon.
 
+#### SnipeRequestTimeoutSeconds (Value)
+Value in seconds before PokeMobBot timesout when querying SkipLagged for Pokemon data.
+
 
 ## Recycling/Items
 #### Executes based on the [scheduled interval](#scheduled-intervals)
