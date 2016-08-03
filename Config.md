@@ -34,8 +34,11 @@ Latitude that the bot starts at. Must be between -90 and 90 values.
 #### Default Longitude (Value)
 Longitude that the bot starts at. Must be between -180 and 180 values
 
+#### Teleport (Value)
+Instead of walking, the bot teleports to travel. This can occur additional softbans, but it is still more efficient for xp/hr.
+
 #### WalkingSpeedInKilometerPerHour
-Obvious walking speed in kilometers per hour
+Obvious walking speed in kilometers per hour. This value is ignored if `Teleport` is set to `true`
 
 #### MaxTravelDistanceInMeters (Value)
 In meters, how far the bot will travel in a radius from the original default location.
