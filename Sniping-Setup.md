@@ -11,7 +11,7 @@ Sniping will execute every Pokestop.
 If `UseGPXPathing` is set to `true` and `GPXFile` is found,
 Sniping will execute every second or based on the value in milliseconds for`MinDelayBetweenSnipes` (whichever is higher).
 
-## [Manual Location Sniping Setup](https://github.com/PocketMobsters/PokeMobBot/wiki/Manual-Locations-Sniping-Guide)
+## [Manual Location Sniping Setup (Currently not working in 1.1.3)](https://github.com/PocketMobsters/PokeMobBot/wiki/Manual-Locations-Sniping-Guide)
 ####Description
 Defined by the scheduled interval above, PokeMobBot will utilize PokeVision to scan each location listed and catch the Pokemon specified in the configuration. This feature is NOT intended for catching individual one-off Pokemon, but instead for teleporting to pre-defined nests that have been known to contain specific Pokemon spawns.
 
