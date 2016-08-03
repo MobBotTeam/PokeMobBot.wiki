@@ -30,7 +30,7 @@
 * [Why do I receive the "(ATTENTION) Encounter problem: Lure Pokemon NotAvailable" error?](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ/#why-do-i-receive-the-attention-encounter-problem-lure-pokemon-notavailable-error)
 
 #### Sniping
-* [Why is my 
+* [Why is PokeMobBot not catching Pokemon when sniping?]()
 
 #### Recycling/Items
 * [Why is my bot recycling items?](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ#why-is-my-bot-recycling-items)
@@ -62,19 +62,15 @@ Instead of your normal password, you will need to create an app password as desc
 4. Follow the instructions to enter the App password (the 16 character code in the yellow bar) in your app.
 5. Select Done.
 
-
-
 ## General
 ### How often does the bot evolve Pokemon, recycle items, or rename Pokemon?
-Every 5th PokeStop it spins.
-
+As defined by the [scheduled intervals](https://github.com/PocketMobsters/PokeMobBot/wiki/Config#scheduled-intervals) section of the Config page.
 
 ### How do I run multiple bots at once?
-Create different directories that each have their own installation and run each of their .exe. If you plan to create a script that runs them, make sure the current working directory in your console is the root of each PokeMobBot's installation.
-
+Create one single directory with your PokeMobBot installation. Next, create a directory for each account that is a copy of the Config folder. Edit the auth.json file with the different account credentials. Create a script that will change directories to the PokeMobBot installation directory. Execute the executable while passing the directory as a parameter.If you plan to create a script that runs them, make sure the current working directory in your console is the root of PokeMobBot's installation directory.
 
 ### How do I run PokeMobBot without any prompts?
-Set `StartupWelcomeDelay` to `false`. This setting is default to `true` to prevent people from locating to the wrong locations by mistake.
+Set `StartupWelcomeDelay` to `false`.
 
 
 ### What does IV mean?
@@ -100,10 +96,10 @@ Every time PokeMobBot evolves, it will evolve as many of that Pokemon limited ba
 ### Why are some Pokemon not being transferred?
 Any Pokemon that meets the below criteria is transferred:
 * Total number of that pokemon species in your invetory is greater than **KeepMinDuplicatePokemon**
-* Below the **KeepMinIVPercentage** value
-* Below the **KeepMinCP** value
-* Is not listed in your **ConfigPokemonsToKeep.ini** config file
-* If `KeepPokemonsThatCanEvolve` set to `True`, you will keep a number of that species based on the number of candies you have. See the below FAQ entry.
+* Below the global **KeepMinIVPercentage** value or **KeepMinIVPercentage** value in your PokemonsTransferFilter for that specific Pokemon
+* Below the global **KeepMinCP** value or **KeepMinCP** value in your PokemonsTransferFilter for that specific Pokemon
+* Is not listed in your **PokemonNotToTransfer** list
+* If `KeepPokemonsThatCanEvolve` set to `True`, you will keep a number of that species based on the number of candies you have.  Combined with `UseLuckyEggsWhileEvolving` it can hold up `UseLuckyEggsMinPokemonAmount` Pokemon in the inventory.See the below FAQ entry.
 
 
 ### Why do I receive the "(ATTENTION)  PokemonInventory is Full. Transferring Pokemon's..." error over and over?
@@ -113,12 +109,12 @@ This can also occur if `KeepPokemonsThatCanEvolve` set to `True` and `EvolveAllP
 
 For example, if you have 600 Pidgey candies, the bot will keep 50 Pidgey's in your inventory before it will start transferring.
 
+This can also occur if `UseLuckyEggsWhileEvolving` is set to `true` because it will hold `UseLuckyEggsMinPokemonAmount` amount of Pokemon that cannot be transferred or evolved.
+
 
 ## Catching
 ### Every Pokemon I try to catch returns CatchFlee and I cannot claim any Pokestops.
-Your account has been soft banned because your account has traveled too far to too short of a time window. 
-The length of the soft ban depends on the distance that you traveled which can be anywhere from 5 mins to 3 hours.
-Check your new location every 30 minutes until you can successfully catch Pokemon again.
+Your account has been soft banned because your account has traveled too far to too short of a time window. PokeMobBot should automatically go through a unsoftbanning process by trying to spin Pokestops until it is successful.
 
 
 ### How do I ignore to catch a Pokemon?
@@ -136,22 +132,27 @@ When a Pokestop is lured a Pokemon spawns on an interval, PokeMobBot can see wha
 Effectively this can be ignored.
 
 ## Sniping
+### Why is PokeMobBot not catching Pokemon when sniping?
+First, make sure that if you have `UseTransferIvForSnipe` set to `true` that the Pokemon being sniped is not in your `PokemonsTransferFilter`. Additionally, if the Pokemon did not have its IV reported, make sure `SnipeIgnoreUnknownIv` is set to  `false`,
+  
+If you use using PogoLocationFeeder for dynamic locations, then the vast majority of locations are fake locations since the data is crowd-sourced and there is little infrastructure to verify each coordiate automatically.
+
+However, our #90_plus_iv channel in Discord verifies each entry automatically unlike other channels.
+
 ## Recycling/Items
 ### Why is my bot recycling items?
-In order to prevent the inventory from getting too full, the bot will automatically recycle items based on the values defined in the Config/ConfigItemList.ini file.
+In order to prevent the inventory from getting too full, the bot will automatically recycle items based on the [recycling config values](https://github.com/PocketMobsters/PokeMobBot/wiki/Config#recyclingitems).
 
 
 ### How does egg hatching work?
-As long as you are under 20 kph, the eggs will hatch automatically when they are ready to hatch. There is no indication in the bot to show hatches.
-To incubate an egg, you must log into the app. The bot may auto-incubate eggs in the future.
+As long as you are under 20 kph, the eggs will hatch automatically when they are ready to hatch. There is no indication in the bot to show hatches. To incubate an egg, set `UseEggIncubators` to `true`
 
 
 ### How do I use Lucky Eggs before the bot evolves Pokemon?
-Set **useLuckyEggsWhileEvolving** to TRUE in the settings. By default, this is set to FALSE. 
+Set `useLuckyEggsWhileEvolving`to `true` in the settings. By default, this is set to FALSE. 
 
-### How can I use incense, lucky eggs, and incubators?
-Open the app on your device with location turned off (to prevent a soft ban) and manually trigger the item. This may change in the future with a feature.
-
+### How can I manully use incense, lucky eggs, and incubators?
+Open the app on your device with location turned off (to prevent a soft ban) and manually trigger the item.
 
 ## Other
 ### When I try to build the source code, I receive a "One or more projects were not loaded correctly" error
