@@ -36,5 +36,6 @@ With this setup, PokeMobBot will rely on a seperate location feeder service call
   "SnipeRequestTimeoutSeconds": 5,
 ```
 3. Run PokeMobBot
-4. There is no indicator currently that PokeMobBot connected to PogoLocationFeeder
-5. If you start getting notifications about Pokemon in PogoFeeder GUI, you set it up correctly. In CLI version, no feedback is given currently due to a broken logger. You should see PokeMobBot attempt to catch some of the Pokemon, but it will not catch them all depending on how quick Pogofeeder finds the coordinates.
+4. If you start getting notifications about Pokemon in PogoFeeder GUI, you set it up correctly. In CLI version, no feedback is given currently due to a broken logger. If PokeMobBot attempts to snipe a Pokemon, it may not be able to due to fake locations or the Pokemon despawning.
+
+###NOTE: All PogoLocationFeeder locations are crowd-sourced which means that they are not verified to be true. This means that the majority of locations being fed to PokeMobBot are most likely false.
