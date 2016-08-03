@@ -53,7 +53,7 @@ Download and Install [Visual Studio 2015](https://go.microsoft.com/fwlink/?LinkI
 7. Save the auth.json file
 8. Edit bin/debug/Config/config.json with your desired settings
  * The defaults settings are generic so you WILL have to modify these to match what you expect from PokeMobBot.
- * More details on these settings can be found [here](https://github.com/PocketMobsters/PokeMobBot/wiki/Config)
+ * The [Config](https://github.com/PocketMobsters/PokeMobBot/wiki/Config) wiki page has more details about these settings
  * For GPX Path Setup, follow the guide at [GPX Pathing Setup](https://github.com/PocketMobsters/PokeMobBot/wiki/Getting-Started#gpx-pathing-setup)
  * For Sniping Setup, follow the guide at [Sniping Setup](https://github.com/PocketMobsters/PokeMobBot/wiki/Sniping-Setup)
 9. Put your latitude and longitude values in the `DefaultLatitude` and `DefaultLongitude` variables 
@@ -61,6 +61,7 @@ Download and Install [Visual Studio 2015](https://go.microsoft.com/fwlink/?LinkI
 10. Save the config.json file
 11. Press `CTRL + F5` and follow the instructions.
  * If you are using a Google account to login which is setup with 2-factor authentication, PokeMobBot will open a Google page in your default browswer and request for your 2-factor token.
+12. Make sure to read up on the [FAQ](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ) and [Common Issues](https://github.com/PocketMobsters/PokeMobBot/wiki/Common-Issues) sections with any issues.
 
 
 **NOTE:** If PogoProtos is missing: Its in the packages folder, just right click the CLI -> Add Reference -> Browse (tab) -> Browse (button) -> go to the packages folder in the root directory and find the PogoProtos
