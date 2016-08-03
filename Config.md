@@ -246,6 +246,9 @@ During a sniping journey, PokeMobBot will end the journey if the number of pokeb
 #### UseSnipeLocationServer (Value)
 Toggle to use a locally hosted location feeder service that PokeMobBot can use to dynamically populate potential sniping locations.
 
+#### UsePokeSnipersLocationServer (Value) (Currently doesnt work for 1.1.3)
+Toggle to reference PokeSnipers.com for dynamic location sniping locations.
+
 See Sniping Guide for more info.
 
 #### SnipeLocationServer (Value)
