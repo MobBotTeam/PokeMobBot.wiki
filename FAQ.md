@@ -12,6 +12,7 @@
 * [What does IV mean?](https://github.com/PocketMobsters/PokeMobBot/wiki/FaQ#what-does-iv-mean)
 
 #### Location
+* [What are some popular default locations?](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ/#what-are-some-popular-default-locations)
 * [How do I know which radius value to use?](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ#how-do-i-know-which-radius-value-to-use)
 
 #### Evolution
@@ -30,7 +31,7 @@
 * [Why do I receive the "(ATTENTION) Encounter problem: Lure Pokemon NotAvailable" error?](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ/#why-do-i-receive-the-attention-encounter-problem-lure-pokemon-notavailable-error)
 
 #### Sniping
-* [Why is PokeMobBot not catching Pokemon when sniping?]()
+* [Why is PokeMobBot not catching Pokemon when sniping?](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ/#why-is-pokemobbot-not-catching-pokemon-when-sniping)
 
 #### Recycling/Items
 * [Why is my bot recycling items?](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ#why-is-my-bot-recycling-items)
@@ -78,6 +79,12 @@ Set `StartupWelcomeDelay` to `false`.
 
 
 ## Location
+### What are some popular default locations?
+* Santa Monica Pier (California) `34.011366, -118.494344`
+* Tokyo Disney (Japan) `35.63034, 139.881754` (`MaxTravelDistanceInMeters` set to `800`)
+* Central Park (New York) `40.7829, -73.9654`
+* Sydney (Australia) `-33.870674, 151.208868`
+
 ### How do I know which radius value to use?
 Visit https://www.freemaptools.com/radius-around-point.htm, this website will help you out! Google Mpas also suports a measure distance right-click option.
 
