@@ -33,7 +33,7 @@ Need help? Join the [Chat](https://github.com/PocketMobsters/PokeMobBot/wiki/Cha
 7. Save the auth.json file
 8. Edit Config/config.json with your desired settings
  * The defaults settings are generic so you WILL have to modify these to match what you expect from PokeMobBot.
- * More details on these settings can be found [here](https://github.com/PocketMobsters/PokeMobBot/wiki/Config)
+ * The [Config](https://github.com/PocketMobsters/PokeMobBot/wiki/Config) wiki page has more details about these settings
  * For GPX Path Setup, follow the guide at [GPX Pathing Setup](https://github.com/PocketMobsters/PokeMobBot/wiki/Getting-Started#gpx-pathing-setup)
  * For Sniping Setup, follow the guide at [Sniping Setup](https://github.com/PocketMobsters/PokeMobBot/wiki/Sniping-Setup)
 9. Put your latitude and longitude values in the `DefaultLatitude` and `DefaultLongitude` variables 
