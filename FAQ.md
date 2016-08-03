@@ -30,6 +30,7 @@
 * [Why do I receive the "(ATTENTION) Encounter problem: Lure Pokemon NotAvailable" error?](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ/#why-do-i-receive-the-attention-encounter-problem-lure-pokemon-notavailable-error)
 
 #### Sniping
+* [Why is my 
 
 #### Recycling/Items
 * [Why is my bot recycling items?](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ#why-is-my-bot-recycling-items)
