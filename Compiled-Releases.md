@@ -41,7 +41,7 @@ Need help? Join the [Chat](https://github.com/PocketMobsters/PokeMobBot/wiki/Cha
 10. Save the config.json file
 11. Run `PokeMobBot` again
  * If you are using a Google account to login which is setup with 2-factor authentication, PokeMobBot will open a Google page in your default browswer and request for your 2-factor token.
-11. Enjoy!
+11. Make sure to read up on the [FAQ](https://github.com/PocketMobsters/PokeMobBot/wiki/FAQ) and [Common Issues](https://github.com/PocketMobsters/PokeMobBot/wiki/Common-Issues) sections with any issues.
 
 ## Changing the Location of the Bot
 1. Get a new latitude and longitude.
