@@ -2,9 +2,8 @@ Each of the following files are populated at different stages of the bots runtim
 
 #Table of Contents
 1. [Config.json](#config.json)
-        
-        * [Device ID](#device)
-        * [Location](#location)
+	* [Device ID](#device)
+	* [Location](#location)
 	* [Evolution](#evolution)
 	* [Upgrading](#upgrading)
 	* [Transferring](#transferring)
