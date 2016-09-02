@@ -2,7 +2,8 @@ Each of the following files are populated at different stages of the bots runtim
 
 #Table of Contents
 1. [Config.json](#config.json)
-    * [Location](#location)
+        * [Device ID](#device)
+        * [Location](#location)
 	* [Evolution](#evolution)
 	* [Upgrading](#upgrading)
 	* [Transferring](#transferring)
@@ -14,6 +15,27 @@ Each of the following files are populated at different stages of the bots runtim
 
 # Config.json
 
+## Device ID settings
+The bot will auto populate this with randomised but valid values on first launch.
+
+ ```JSON
+{
+  "DeviceSettings": { 
+    "DeviceId": "xxx",
+    "AndroidBoardName": "universal7420",
+    "AndroidBootloader": "G920FXXS3DPD2",
+    "DeviceBrand": "samsung",
+    "DeviceModel": "zeroflte",
+    "DeviceModelIdentifier": "SM-G920F",
+    "DeviceModelBoot": "qcom",
+    "HardwareManufacturer": "samsung",
+    "HardwareModel": "SM-G920F",
+    "FirmwareBrand": "zerofltexx",
+    "FirmwareTags": "release-keys",
+    "FirmwareType": "user",
+    "FirmwareFingerprint": "samsung/zerofltexx/zeroflte:6.0.1/MMB29K/G920FXXS3DPD2:user/release-keys"
+  },
+```
 ###Scheduled Intervals
 #### Non-GPX
 If `UseGPXPathing` is set to `false`,
@@ -53,6 +75,40 @@ Path of the GPX file relative to the .exe file. Place the GPX file in the same d
 #### MaxSpawnLocationOffset (Value)
 When PokeMobBot boots, the default location will be offset based on this multiplier. Most users will not need to modify this.
 
+#### UsePokeStopLuckyNumber (Value)
+PokeMobBot will use the value from `PokestopSkipLuckyNumber as your lucky number when rolling a dice, skipping the next stop if hit when set to `true`.
+
+#### PokestopSkipLuckyNumberMinUse (Value)
+
+#### PokestopSkipLuckyNumber (Value)
+Your lucky number, needs to be within range of `PokestopSkipLuckyMin`and `PokestopSkipLuckyMax`.
+
+#### PokestopSkipLuckyMin (Value)
+The lowest number available to roll.
+
+#### PokestopSkipLuckyMax (Value)
+The highest number available to roll.
+
+#### RandomizeWalkingSpeed (Value)
+Randomises your walking speed at the interval of `MinutesUntilRandomizeWalkingSpeed`.
+
+#### MinutesUntilRandomizeWalkingSpeed (Value)
+Time between randomising your speed, lowest value is 1 (minute).
+
+#### MinRandomizeWalkingSpeedInKph (Value)
+Lowest available speed to randomise from in km/h.
+
+#### MaxRandomizeWalkingSpeedInKph (Value)
+Highest available speed to randomise from in km/h,
+
+#### UseMapzenApiElevation (Value)
+Uses Mapzen API to automagically get elevation for your location if set to `true`
+
+#### MapzenApiElevationKey (Value)
+Your Mapzen Elevation API key in the format of `elevation-XXXXXXX`
+
+
+####
 ## Evolution
 ### Executes based on the [scheduled interval](#scheduled-intervals)
 #### EvolveAllPokemonAboveIV (Value)
@@ -178,8 +234,14 @@ Minimum accuracy for humanize throw
 #### ThrowAccuracyMax (Value)
 Maximum accuracy for humanize throw
 
-#### ThrowSpinFrequency 
+#### ThrowSpinFrequency (Value)
 Chance to spin for extra experience
+
+#### ThrowMissFrequency (Value)
+Frequency to entirely miss a throw.
+
+#### ThrowInsideCircleFrequency (Value)
+Frequency to throw inside the smaller circle.
 
 ### Berries
 NOTE: PokeMobBot will use a razzberry if any of the conditions are true:
@@ -311,8 +373,62 @@ PokeMobBot will detect if it needs to update if set to `true`
 #### DelayBetweenPokemonCatch (Value)
 Delay in milliseconds between attempts to catch a Pokemon.
 
+#### MinRandomizeDelayMilliseconds (Value)
+Delay in milliseconds for the minimum randomised value to subtract.
+
+#### MaxRandomizeDelayMilliseconds (Value)
+Delay in milliseconds for the maximum randomised value to add.
+
+#### ReRandomizeDelayOnStart (Value)
+Uses `MaxRandomizeDelayMilliseconds` and `MinRandomizeDelayMilliseconds` to scramble all delays on every launch.
+
 #### DelayBetweenPlayerActions (Value)
 Delay in milliseconds between transfers/recycles/evolutions/etc.
+
+#### DelayPositionCheckState (Value)
+Delay in milliseconds between checking state.
+
+#### DelayPokestop (Value)
+Delay in milliseconds at PokeStop.
+
+#### DelayCatchPokemon (Value)
+Delay in milliseconds before throwing a ball to catch the Pokemon.
+
+#### DelayBetweenPokemonCatch (Value)
+Delay in milliseconds between catching Pokemons.
+
+#### DelayCatchNearbyPokemon
+Delay in milliseconds to catch nearby Pokemon.
+
+#### DelayCatchLurePokemon (Value)
+Delay in milliseconds to catch lured Pokemon.
+
+#### DelayCatchIncensePokemon (Value)
+Delay in milliseconds to catch Pokemon attracted by Incense.
+
+#### DelayEvolvePokemon (Value)
+Delay in milliseconds for evolving Pokemon.
+
+#### DelayEvolveVariation (Value)
+-------
+
+#### DelayTransferPokemon (Value)
+Delay in milliseconds for transferring Pokemon.
+
+#### DelayDisplayPokemon (Value)
+Delay in milliseconds for displaying Pokemon on launch.
+
+#### DelayUseLuckyEgg (Value)
+Delay in milliseconds to trigger lucky eggs.
+
+#### DelaySoftbanRetry (Value)
+Delay in milliseconds to try to spin stops for unbanning.
+
+#### DelayRecyleItem (Value)
+Delay in milliseconds for recycling items.
+
+#### DelaySnipePokemon (Value)
+Delay in milliseconds for sniping Pokemon.
 
 #### DumpPokemonStats (Value)
 When set to 'true', PokeMobBot will output a .txt file of the list of Pokemon in your inventory sorted by IV in a Dumps directory.
