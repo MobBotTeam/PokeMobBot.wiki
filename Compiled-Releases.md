@@ -21,12 +21,16 @@ Need help? Join the [Chat](https://github.com/PocketMobsters/PokeMobBot/wiki/Cha
 
      ```JSON
 {
-  "AuthType": "google",
-  "GoogleRefreshToken": null,
-  "PtcUsername": null,
-  "PtcPassword": null,
-  "GoogleUsername": "ReachForTheSkies@gmail.com",
-  "GooglePassword": "howdyhowdyhowdy"
+   "AuthType": "ptc",
+  "GoogleRefreshToken": "",
+  "GoogleUsername": "john-hanke@gmail.com",
+  "GooglePassword": "password or app password",
+  "PtcUsername": "john-hanke",
+  "PtcPassword": "password",
+  "UseProxy": false,
+  "ProxyLogin": "username for your proxy if applicable",
+  "ProxyPass": "password for your proxy if applicable",
+  "ProxyUri": "http://ip:port"
 }
 ```
 
